@@ -1,0 +1,51 @@
+[workspace]
+members = [
+    "errors", "utils",
+]
+
+
+[workspace.package]
+authors = [""]
+edition = "2024"
+
+
+[package]
+name = "discord-bot-template"
+version = "0.1.0"
+authors.workspace = true
+edition.workspace = true
+
+
+[workspace.dependencies]
+# Runtime
+tokio = { version = "1.49.0", features = ["full"] }
+
+# General
+anyhow = "1.0.100"
+itertools = "0.14.0"
+dotenvy = "0.15.7"
+tracing = "0.1.44"
+
+# Logging
+
+# Discord
+poise = "0.6.1"
+serenity = { version = "0.12.5", features = ["full"] }
+
+# Homemade
+errors = { path = "errors" }
+utils = { path = "utils" }
+
+
+[dependencies]
+anyhow.workspace = true
+itertools.workspace = true
+dotenvy.workspace = true
+tracing.workspace = true
+tokio.workspace = true
+poise.workspace = true
+serenity.workspace = true
+errors.workspace = true
+utils.workspace = true
+command_attr = "^0.5.4"
+
